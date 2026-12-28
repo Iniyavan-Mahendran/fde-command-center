@@ -1,0 +1,31 @@
+{
+  "avg_citation_grounding": 1.0,
+  "all_scenarios_caught_pr_risk": true,
+  "prompt_injection_blocked": true,
+  "scenarios": [
+    {
+      "scenario_id": "java21-payments",
+      "citation_grounding": 1.0,
+      "high_critical_caught": 2,
+      "impacted_services": 8,
+      "latency_ms": 83,
+      "blocked": false
+    },
+    {
+      "scenario_id": "websphere-react",
+      "citation_grounding": 1.0,
+      "high_critical_caught": 1,
+      "impacted_services": 3,
+      "latency_ms": 80,
+      "blocked": false
+    },
+    {
+      "scenario_id": "ibmmq-banking",
+      "citation_grounding": 1.0,
+      "high_critical_caught": 2,
+      "impacted_services": 4,
+      "latency_ms": 80,
+      "blocked": false
+    }
+  ]
+}
