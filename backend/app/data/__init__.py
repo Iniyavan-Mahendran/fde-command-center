@@ -1,0 +1,1 @@
+"""Synthetic enterprise catalog package."""
