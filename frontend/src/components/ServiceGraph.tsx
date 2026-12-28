@@ -11,8 +11,8 @@ const TIER_COLUMNS: Record<string, number> = {
   integration: 230,
   core: 390,
   infra: 560,
-  analytics: 700,
-  data: 700,
+  analytics: 730,
+  data: 730,
 }
 
 export function ServiceGraph({ nodes, edges, rootService }: Props) {
@@ -36,7 +36,7 @@ export function ServiceGraph({ nodes, edges, rootService }: Props) {
 
   return (
     <div className="w-full overflow-x-auto rounded-lg border border-slate-800 bg-slate-950/90 p-2">
-      <svg viewBox="0 0 800 370" className="w-full min-w-[680px] h-[340px]">
+      <svg viewBox="0 0 840 370" className="w-full min-w-[680px] h-[340px]">
         <defs>
           <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
             <polygon points="0 0, 8 3, 0 6" fill="#475569" />
